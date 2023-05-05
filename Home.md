@@ -18,4 +18,7 @@ The first question that we can clearly answer is: Is there a correlation between
 
 ### Video:
 
+https://www.youtube.com/watch?v=jN55NwW2eNk
+
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=jN55NwW2eNk)
