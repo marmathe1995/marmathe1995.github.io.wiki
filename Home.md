@@ -14,3 +14,5 @@ The visualization that I ended up with is a scatterplot with Math on the X-axis 
 <img width="579" alt="Screenshot 2023-05-05 at 9 44 37 AM" src="https://user-images.githubusercontent.com/113921600/236475714-cad8a68b-41df-473a-87a3-83361d6e44dd.png">
 
 The first question that we can clearly answer is: Is there a correlation between math scores and reading/writing scores? The answer is yes, there is a clear positive correlation between math scores and reading/writing scores. We can also see that parental education impacts scores with the bottom area of the graph mostly showing yellow circles while the top of the scores generally has darker red circles. We can see as well that if you prepped for the exams you were more likely to do better, there are more larger circles at the top and smaller circles at the bottom. If you hover over certain data points you can also glean more information of each data point. 
+<img width="603" alt="Screenshot 2023-05-05 at 9 52 46 AM" src="https://user-images.githubusercontent.com/113921600/236477161-6d6ff561-aa2e-4806-b5b4-b42b91251abf.png">
+
