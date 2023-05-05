@@ -17,8 +17,8 @@ The first question that we can clearly answer is: Is there a correlation between
 <img width="603" alt="Screenshot 2023-05-05 at 9 52 46 AM" src="https://user-images.githubusercontent.com/113921600/236477161-6d6ff561-aa2e-4806-b5b4-b42b91251abf.png">
 
 ### Video:
+<img width="897" alt="Screenshot 2023-05-05 at 11 37 23 AM" src="https://user-images.githubusercontent.com/113921600/236504094-55de27bb-4049-4bef-8ef9-abc25e73beea.png">
 
-https://www.youtube.com/watch?v=jN55NwW2eNk
 
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=jN55NwW2eNk)
+[![<img width="897" alt="Screenshot 2023-05-05 at 11 37 23 AM" src="https://user-images.githubusercontent.com/113921600/236504094-55de27bb-4049-4bef-8ef9-abc25e73beea.png">](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=jN55NwW2eNk)
